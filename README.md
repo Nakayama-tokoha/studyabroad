@@ -12,10 +12,10 @@
 
 ## 各種変更手順
 - 文章・日程・金額・リンクを直す場合  
-  リポジトリの「Code」タブを開き、index.html をクリック  
-　右上の鉛筆アイコン(Edit this file)を押す  
-　直したい箇所を探して書き換えます(キーボードの Ctrl+F が使えます)  
-　右上の「Commit changes...」を押し、そのまま「Commit changes」で確定  
+リポジトリの「Code」タブを開き、index.html をクリック  
+右上の鉛筆アイコン(Edit this file)を押す  
+直したい箇所を探して書き換えます(キーボードの Ctrl+F が使えます)  
+右上の「Commit changes...」を押し、そのまま「Commit changes」で確定  
 - 書類を差し替える  
 　　files フォルダを開く  
 　　右上の「Add file」→「Upload files」を選択  
