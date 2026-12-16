@@ -17,12 +17,12 @@
 直したい箇所を探して書き換えます(キーボードの Ctrl+F が使えます)  
 右上の「Commit changes...」を押し、そのまま「Commit changes」で確定  
 - 書類を差し替える  
-　　files フォルダを開く  
-　　右上の「Add file」→「Upload files」を選択  
-　　新しいファイルを、今と同じ名前にしてアップロードし、「Commit changes」を押す。同じ名前なら上書きされます  
+files フォルダを開く  
+右上の「Add file」→「Upload files」を選択  
+新しいファイルを、今と同じ名前にしてアップロードし、「Commit changes」を押す。同じ名前なら上書きされます  
 - 写真を追加する
-  写真を `images/` にアップロードする（横幅1200px程度・JPEG・1枚500KB以下が目安。大きすぎると表示が遅くなります）。
-  `index.html` の載せたい場所に、次のように書く。  
+写真を `images/` にアップロードする（横幅1200px程度・JPEG・1枚500KB以下が目安。大きすぎると表示が遅くなります）。
+`index.html` の載せたい場所に、次のように書く。  
 **1枚だけ載せる場合：**  
 ```html  
 <figure class="ph"><img src="images/ファイル名.jpg" alt="写真の説明"><figcaption>キャプション</figcaption></figure>  
