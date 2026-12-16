@@ -42,12 +42,6 @@ files フォルダを開く
 * フォント：`style.css` の `body{font-family:` の行を変更  
 * 書類の差し替え：`files/` に同じ名前のファイルをアップロードして上書き  
  
-## GitHub Pagesで公開する手順
-1. GitHubで新しいリポジトリを作成する
-2. このフォルダの中身をすべてアップロードする(Add file → Upload files)
-3. Settings → Pages で、Branch を `main`、フォルダを `/ (root)` にして Save
-4. しばらくすると `https://ユーザー名.github.io/リポジトリ名/` で開けます
-
 ## 注意
 - 公開リポジトリは誰でも閲覧できますので、学内で要確認。
 - 写真に人物が写っている場合は、公開・掲載の許可を確認。
