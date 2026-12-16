@@ -38,9 +38,9 @@ files フォルダを開く
 `alt` には写真の内容を書いてください(音声読み上げや、画像が表示されないときに使われます)。  
 
 - 文字の大きさ・フォント・色を変更する場合  
-　　文字：`style.css` の `html{font-size:17px}` の数字を変更  
-　　フォント：`style.css` の `body{font-family:` の行を変更  
-　　書類の差し替え：`files/` に同じ名前のファイルをアップロードして上書き  
+文字：`style.css` の `html{font-size:17px}` の数字を変更  
+フォント：`style.css` の `body{font-family:` の行を変更  
+書類の差し替え：`files/` に同じ名前のファイルをアップロードして上書き  
  
 ## GitHub Pagesで公開する手順
 1. GitHubで新しいリポジトリを作成する
