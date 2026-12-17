@@ -66,3 +66,20 @@ a.dl{display:inline-block;margin:2px 4px 2px 0;border:1px solid var(--ac);color:
 .ph figcaption{font-size:.88rem;color:var(--mu);margin-top:6px}
 .phs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:1em 0}
 .phs img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+
+/* 見開き表示 */
+#bm{font-size:.85rem;white-space:nowrap}
+main.spread{max-width:1560px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+main.spread section.on{min-width:0}
+main.spread section.on.solo{grid-column:1/-1;max-width:860px;width:100%;margin:0 auto}
+main.spread section.on.span2{grid-column:1/-1;max-width:none}
+.mapw{overflow-x:auto;margin:.8em 0}
+.mapw img{width:100%;min-width:640px;height:auto;display:block;border-radius:14px}
+ul.cols{columns:3 220px;column-gap:28px;padding-left:0;list-style:none}
+ul.cols>li{break-inside:avoid;margin-bottom:.6em}
+ul.cols ul{margin:.1em 0 0;padding-left:1.2em;list-style:disc}
+@media (max-width:760px){#bm{display:none}}
+main.spread table{font-size:.88rem}
+main.spread th,main.spread td{padding:7px 9px}
+td,th{word-break:auto-phrase;line-break:strict}
+th:last-child,td:last-child{min-width:3.2em}
